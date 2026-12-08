@@ -10,22 +10,58 @@ public static class InputValidator
     public static int ReadIntInRange(string prompt, int min, int max)
     {
         // TODO (Task 2): this version crashes on "abc" and accepts any number
-        Console.Write(prompt);
-        return Convert.ToInt32(Console.ReadLine());
+        while (true)
+        {
+            Console.Write(prompt);
+            string input = Console.ReadLine() ?? "";
+            if (int.TryParse(input, out int value))
+            {
+                if (value >= min && value <= max)
+                    return value;
+                else
+                    ConsoleUI.ShowError($"Please enter a number between {min} and {max}.");
+            }
+            else
+            {
+                ConsoleUI.ShowError("Invalid input. Please enter a valid integer.");
+            }
+        }
     }
 
     public static string ReadTag(string prompt)
     {
         // TODO (Task 2): this version accepts anything, even an empty tag
-        Console.Write(prompt);
-        return Console.ReadLine();
+        while (true)
+        {
+            Console.Write(prompt);
+            string input = Console.ReadLine() ?? "";
+            if (Regex.IsMatch(input, @"^[A-Za-z0-9]+$"))
+            {
+                return input;
+            }
+            else
+            {
+                ConsoleUI.ShowError("Invalid tag. Please enter a non-empty alphanumeric tag.");
+            }
+        }
     }
 
     public static string ReadEmail(string prompt)
     {
         // TODO (Task 2): this version accepts anything, even "ram@"
-        Console.Write(prompt);
-        return Console.ReadLine();
+        while (true)
+        {
+            Console.Write(prompt);
+            string input = Console.ReadLine() ?? "";
+            if (Regex.IsMatch(input, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
+            {
+                return input;
+            }
+            else
+            {
+                ConsoleUI.ShowError("Invalid email. Please enter a valid email address.");
+            }
+        }
     }
 
     // ------------------------------------------------------------ Given
