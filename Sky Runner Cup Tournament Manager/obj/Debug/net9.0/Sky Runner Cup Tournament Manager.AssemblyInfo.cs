@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Sky Runner Cup Tournament Manager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+815c9fad840fc7b76db59a21a75849974b8a4eb8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Sky Runner Cup Tournament Manager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Sky Runner Cup Tournament Manager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
