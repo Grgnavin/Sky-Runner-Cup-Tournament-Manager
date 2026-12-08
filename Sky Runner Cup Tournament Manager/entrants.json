@@ -1,0 +1,30 @@
+[
+  {
+    "Tag": "SkyFox_7",
+    "Email": "sita.gurung@example.com",
+    "Age": 19,
+    "Tier": "Gold",
+    "RegisteredOn": "2026-12-01T00:00:00"
+  },
+  {
+    "Tag": "PokharaPro",
+    "Email": "aarav.k@example.com",
+    "Age": 22,
+    "Tier": "Platinum",
+    "RegisteredOn": "2026-12-01T00:00:00"
+  },
+  {
+    "Tag": "MayaRuns",
+    "Email": "maya.thapa@example.com",
+    "Age": 17,
+    "Tier": "Silver",
+    "RegisteredOn": "2026-12-01T00:00:00"
+  },
+  {
+    "Tag": "Kiran_K",
+    "Email": "kiran@example.com",
+    "Age": 25,
+    "Tier": "Bronze",
+    "RegisteredOn": "2026-12-01T00:00:00"
+  }
+]

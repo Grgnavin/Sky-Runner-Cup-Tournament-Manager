@@ -1,0 +1,21 @@
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\bin\Debug\net9.0\Sky Runner Cup Tournament Manager.exe
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\bin\Debug\net9.0\Sky Runner Cup Tournament Manager.deps.json
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\bin\Debug\net9.0\Sky Runner Cup Tournament Manager.runtimeconfig.json
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\bin\Debug\net9.0\Sky Runner Cup Tournament Manager.dll
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\bin\Debug\net9.0\Sky Runner Cup Tournament Manager.pdb
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\bin\Debug\net9.0\System.IO.Pipelines.dll
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\bin\Debug\net9.0\System.Text.Encodings.Web.dll
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\Sky Runner Cup Tournament Manager.csproj.AssemblyReference.cache
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\Sky Runner Cup Tournament Manager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\Sky Runner Cup Tournament Manager.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\Sky Runner Cup Tournament Manager.AssemblyInfo.cs
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\Sky Runner Cup Tournament Manager.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\Sky Runner Cup Tournament Manager.sourcelink.json
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\Sky Runn.66BC52CF.Up2Date
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\Sky Runner Cup Tournament Manager.dll
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\refint\Sky Runner Cup Tournament Manager.dll
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\Sky Runner Cup Tournament Manager.pdb
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\Sky Runner Cup Tournament Manager.genruntimeconfig.cache
+C:\Users\ACER\Desktop\Assignment\System Design and Development\Sky Runner Cup Tournament Manager\Sky Runner Cup Tournament Manager\obj\Debug\net9.0\ref\Sky Runner Cup Tournament Manager.dll

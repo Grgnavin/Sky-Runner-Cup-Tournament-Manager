@@ -1,0 +1,7 @@
+[LOG - 2026-12-08 09:38:14] entrants.json not found. Starting with an empty list.
+[LOG - 2026-12-08 09:38:14] No entrants found. Adding 4 starter entrants.
+[LOG - 2026-12-08 09:38:14] Saved 4 entrants to entrants.json
+[LOG - 2026-12-08 09:38:14] Program started.
+[LOG - 2026-12-08 09:38:43] Program finished.
+[LOG - 2026-12-08 09:44:38] Loaded 4 entrants from entrants.json
+[LOG - 2026-12-08 09:44:38] Program started.

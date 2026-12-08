@@ -33,17 +33,23 @@ public static class ConsoleUI
     // ------------------------------------------------------------ Task 1
     public static void ShowError(string message)
     {
-        Console.WriteLine(message);   // TODO (Task 1): red, starts with "[ERROR] "
+        Console.ForegroundColor = ConsoleColor.Red;
+        Console.WriteLine("[ERROR] " + message);
+        Console.ResetColor();
     }
 
     public static void ShowSuccess(string message)
     {
-        Console.WriteLine(message);   // TODO (Task 1): green, starts with "[OK] "
+        Console.ForegroundColor = ConsoleColor.Green;
+        Console.WriteLine("[OK] " + message);
+        Console.ResetColor();
     }
 
     public static void ShowWarning(string message)
     {
-        Console.WriteLine(message);   // TODO (Task 1): yellow, starts with "[!] "
+        Console.ForegroundColor = ConsoleColor.Yellow;
+        Console.WriteLine("[!] " + message);
+        Console.ResetColor();
     }
 
     // ------------------------------------------------------------ Given
