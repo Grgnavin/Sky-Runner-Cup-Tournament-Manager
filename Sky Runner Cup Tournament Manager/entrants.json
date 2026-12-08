@@ -14,17 +14,17 @@
     "RegisteredOn": "2026-12-01T00:00:00"
   },
   {
-    "Tag": "MayaRuns",
-    "Email": "maya.thapa@example.com",
-    "Age": 17,
-    "Tier": "Silver",
-    "RegisteredOn": "2026-12-01T00:00:00"
-  },
-  {
     "Tag": "Kiran_K",
     "Email": "kiran@example.com",
     "Age": 25,
-    "Tier": "Bronze",
+    "Tier": "Platinum",
     "RegisteredOn": "2026-12-01T00:00:00"
+  },
+  {
+    "Tag": "rwgrwgweg",
+    "Email": "maik@gmail.com",
+    "Age": 23,
+    "Tier": "Silver",
+    "RegisteredOn": "2026-12-08T10:28:09.0385604+05:45"
   }
 ]
