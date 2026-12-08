@@ -48,9 +48,46 @@ public class TournamentApp
     // ------------------------------------------------------------ Task 3
     private void ShowRegistrationsMenu()
     {
-        // TODO (Task 3): build this submenu by following ShowReportsMenu() below
-        ConsoleUI.ShowWarning("The Registrations menu is not built yet (Task 3).");
-        ConsoleUI.Pause();
+        bool back = false;
+
+    while (!back)
+    {
+        ConsoleUI.ShowHeader("Main Menu > Registrations");
+
+        ConsoleUI.ShowMenu(new string[]
+        {
+            "1. Register entrant",
+            "2. View all entrants",
+            "3. Change entrant tier",
+            "4. Withdraw entrant",
+            "0. Back to Main Menu"
+        });
+
+        int choice = InputValidator.ReadMenuChoice(4);
+
+        switch (choice)
+        {
+            case 1:
+                RegisterEntrant();
+                break;
+
+            case 2:
+                ViewAllEntrants();
+                break;
+
+            case 3:
+                ChangeTier();
+                break;
+
+            case 4:
+                WithdrawEntrant();
+                break;
+
+            case 0:
+                back = true;
+                break;
+        }
+    }
     }
 
     // ------------------------------------------------------------ Given
