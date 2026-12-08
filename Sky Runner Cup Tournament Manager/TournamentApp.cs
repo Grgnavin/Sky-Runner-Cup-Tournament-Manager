@@ -173,7 +173,7 @@ public class TournamentApp
 
         // Step 1: Collect and validate player details
         string tag = InputValidator.ReadTag("Player tag (3-16 characters): ");
-        string email = InputValidator.ReadEmail("Email address: ");
+        string email = InputValidator.ReadEmail("Email email: ");
 
         int age = InputValidator.ReadIntInRange(
             "Age (13-60): ",
@@ -223,10 +223,50 @@ public class TournamentApp
     }
 
     // ------------------------------------------------------------ Task 5
+    
     private void WithdrawEntrant()
     {
-        // TODO (Task 5)
-        ConsoleUI.ShowWarning("Withdrawing is not built yet (Task 5).");
+        ConsoleUI.ShowHeader("Main Menu > Registrations > Withdraw Entrant");
+
+        // Step 1: Ask for the player's tag
+        string tag = InputValidator.ReadTag("Enter player tag: ");
+
+        // Step 2: Find the player
+        Entrant entrant = manager.FindByTag(tag);
+
+        if (entrant == null)
+        {
+            ConsoleUI.ShowError("No entrant found with tag: " + tag);
+        }
+        else
+        {
+            // Step 3: Display player details
+            Console.WriteLine("\n--- Entrant Details ---");
+            Console.WriteLine("Player Tag: " + entrant.Tag);
+            Console.WriteLine("Email: " + entrant.Email);
+            Console.WriteLine("Age: " + entrant.Age);
+            Console.WriteLine("Tier: " + entrant.Tier);
+
+            // Step 4: Ask for confirmation
+            if (InputValidator.ReadYesNo("Are you sure you want to withdraw this entrant?"))
+            {
+                if (manager.Withdraw(tag))
+                {
+                    ConsoleUI.ShowSuccess("Entrant withdrawn successfully!");
+                }
+                else
+                {
+                    ConsoleUI.ShowError("Withdrawal failed.");
+                }
+            }
+            else
+            {
+                ConsoleUI.ShowWarning("Withdrawal cancelled.");
+            }
+        }
+
+        // Step 5: Pause before returning
         ConsoleUI.Pause();
     }
+
 }

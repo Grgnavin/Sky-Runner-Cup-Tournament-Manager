@@ -35,7 +35,7 @@ public static class InputValidator
         {
             Console.Write(prompt);
             string input = Console.ReadLine() ?? "";
-            if (Regex.IsMatch(input, @"^[A-Za-z0-9_]+$"))
+            if (Regex.IsMatch(input, @"^[A-Za-z0-9_]{3,16}$"))
             {
                 return input;
             }

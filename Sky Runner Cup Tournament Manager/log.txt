@@ -7,3 +7,19 @@
 [LOG - 2026-12-08 09:44:38] Program started.
 [LOG - 2026-12-08 09:48:12] Loaded 4 entrants from entrants.json
 [LOG - 2026-12-08 09:48:12] Program started.
+[LOG - 2026-12-08 10:11:32] Loaded 4 entrants from entrants.json
+[LOG - 2026-12-08 10:11:32] Program started.
+[LOG - 2026-12-08 10:12:39] Saved 5 entrants to entrants.json
+[LOG - 2026-12-08 10:12:39] Registered Navingrg (Gold).
+[LOG - 2026-12-08 10:13:11] Saved 5 entrants to entrants.json
+[LOG - 2026-12-08 10:13:11] Changed Navingrg from Gold to Silver.
+[LOG - 2026-12-08 10:13:31] Saved 4 entrants to entrants.json
+[LOG - 2026-12-08 10:13:31] Withdrew Navingrg.
+[LOG - 2026-12-08 10:21:34] Loaded 4 entrants from entrants.json
+[LOG - 2026-12-08 10:21:34] Program started.
+[LOG - 2026-12-08 10:22:36] Saved 5 entrants to entrants.json
+[LOG - 2026-12-08 10:22:36] Registered navingrg (Gold).
+[LOG - 2026-12-08 10:22:52] Saved 5 entrants to entrants.json
+[LOG - 2026-12-08 10:22:52] Changed navingrg from Gold to Bronze.
+[LOG - 2026-12-08 10:23:41] Saved 4 entrants to entrants.json
+[LOG - 2026-12-08 10:23:41] Withdrew navingrg.
