@@ -166,11 +166,17 @@ public class TournamentApp
     }
 
     // ------------------------------------------------------------ Task 4
-    private void RegisterEntrant()
+        private void RegisterEntrant()
     {
-        // TODO (Task 4)
-        ConsoleUI.ShowWarning("Registering is not built yet (Task 4).");
-        ConsoleUI.Pause();
+            ConsoleUI.ShowHeader("Main Menu > Registrations > Register Entrant");
+
+            string tag = InputValidator.ReadTag("Player tag (3-16 characters): ");
+            string email = InputValidator.ReadEmail("Email address: ");
+            int age = InputValidator.ReadIntInRange("Age (13-60): ",
+                TournamentManager.MinAge, TournamentManager.MaxAge);
+
+            string tier = InputValidator.ReadChoiceFromList(
+                "Select tournament tier:", TournamentManager.Tiers);
     }
 
     // ------------------------------------------------------------ Task 5
