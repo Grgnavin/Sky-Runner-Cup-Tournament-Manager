@@ -166,17 +166,60 @@ public class TournamentApp
     }
 
     // ------------------------------------------------------------ Task 4
-        private void RegisterEntrant()
+        
+    private void RegisterEntrant()
     {
-            ConsoleUI.ShowHeader("Main Menu > Registrations > Register Entrant");
+        ConsoleUI.ShowHeader("Main Menu > Registrations > Register Entrant");
 
-            string tag = InputValidator.ReadTag("Player tag (3-16 characters): ");
-            string email = InputValidator.ReadEmail("Email address: ");
-            int age = InputValidator.ReadIntInRange("Age (13-60): ",
-                TournamentManager.MinAge, TournamentManager.MaxAge);
+        // Step 1: Collect and validate player details
+        string tag = InputValidator.ReadTag("Player tag (3-16 characters): ");
+        string email = InputValidator.ReadEmail("Email address: ");
 
-            string tier = InputValidator.ReadChoiceFromList(
-                "Select tournament tier:", TournamentManager.Tiers);
+        int age = InputValidator.ReadIntInRange(
+            "Age (13-60): ",
+            TournamentManager.MinAge,
+            TournamentManager.MaxAge
+        );
+
+        string tier = InputValidator.ReadChoiceFromList(
+            "Select tournament tier:",
+            TournamentManager.Tiers
+        );
+
+        // Step 2: Display registration summary
+        Console.WriteLine("\n--- Registration Summary ---");
+        Console.WriteLine("Player Tag: " + tag);
+        Console.WriteLine("Email: " + email);
+        Console.WriteLine("Age: " + age);
+        Console.WriteLine("Tier: " + tier);
+
+        // Step 3: Ask for confirmation
+        if (InputValidator.ReadYesNo("Confirm registration?"))
+        {
+            try
+            {
+                Entrant entrant = new Entrant(tag, email, age, tier);
+
+                manager.Register(entrant);
+
+                ConsoleUI.ShowSuccess("Player registered successfully!");
+            }
+            catch (DuplicateEntrantException ex)
+            {
+                ConsoleUI.ShowError(ex.Message);
+            }
+            catch (ArgumentException ex)
+            {
+                ConsoleUI.ShowError(ex.Message);
+            }
+        }
+        else
+        {
+            ConsoleUI.ShowWarning("Registration cancelled.");
+        }
+
+        // Step 4: Pause before returning
+        ConsoleUI.Pause();
     }
 
     // ------------------------------------------------------------ Task 5
